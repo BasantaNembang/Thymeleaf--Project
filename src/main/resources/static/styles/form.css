@@ -1,0 +1,45 @@
+.formContainer{
+  width: 52rem;
+  border: 1px solid;
+  margin: 5rem auto;
+}
+h2{
+text-align: center;
+  font-size: 2rem;
+}
+input{
+width: 17rem;
+  height: 1.5rem;
+  }
+  label{
+  font-size: 1.3rem;
+
+  }
+.inputbox{
+  margin: 2rem;
+}
+button{
+width: 4rem;
+  height: 1.7rem;
+  background-color: #2d2dff;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  color: whitesmoke;
+  margin: 2rem;}
+
+  .back{
+  background-color: red;
+    width: 4rem;
+    height: 1.7rem;
+    border-radius: 5px;
+    color: whitesmoke;
+    margin: 2rem;
+    display: block;
+    text-align: center;
+    list-style: none;
+    text-decoration: navajowhite;
+    padding-top: 4px;
+    box-sizing: border-box;
+  }
+

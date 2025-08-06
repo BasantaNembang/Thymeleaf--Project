@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+    <link th:href="@{/styles/form.css}" rel="stylesheet" />
+</head>
+<body>
+
+
+<div class="formContainer">
+    <h2>Update new Student</h2>
+    <form action="#" th:object="${student}" th:action="@{/updateStudent}" method="post">
+        <div class="inputbox">
+            <label for="id">Enter ID :</label> <br>
+            <input type="number" id="id" placeholder="Enter ID" th:field="*{id}" required min="2" max="100">
+        </div>
+        <div class="inputbox">
+            <label for="name">Enter Name :</label> <br>
+            <input type="text" id="name" placeholder="Enter Name" th:field="*{name}"  required minlength="5" maxlength="25">
+        </div>
+        <div class="inputbox">
+            <label for="sem">Enter sem :</label> <br>
+            <input type="text" id="sem" placeholder="Enter sem" th:field="*{sem}"   required minlength="5" maxlength="25">
+        </div>
+        <div class="inputbox">
+            <label for="address">Enter Address :</label> <br>
+            <input type="text" id="address" placeholder="Enter Address" th:field="*{address}"  required minlength="5" maxlength="25">
+        </div>
+        <button type="submit">UPDATE</button>
+        <a href="#" th:href="@{/}" class="back">Back</a>
+    </form>
+
+</div>
+</body>
+</html>

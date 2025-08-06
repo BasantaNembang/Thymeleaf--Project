@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+    <link th:href="@{/styles/homepage.css}" rel="stylesheet" />
+</head>
+<body>
+
+ <div class="tableContainer">
+
+<!--     <p th:text="${students}"></p>-->
+
+
+     <a th:href="@{/addStudent}">
+        <button >Add Student</button>
+     </a>
+
+
+     <header>Students</header>
+     <table>
+         <thead>
+            <tr>
+                  <th><a  th:href="@{/(sortField='id')}">ID</a></th>
+                  <th><a href="#"  th:href="@{/(sortField='name')}" >Name</a> </th>
+                  <th>Sem</th>
+                  <th>Address</th>
+                  <th>Action</th>
+            </tr>
+         </thead>
+
+         <tbody>
+                     <tr th:each="each: ${students}">
+                           <td th:text="${each.id}"></td>
+                           <td th:text="${each.name}"></td>
+                           <td th:text="${each.sem}"></td>
+                           <td th:text="${each.address}"></td>
+                          <td > <a href="#" th:href="@{/updateStudent/{id}(id=${each.id})}" class="updateBtn" >UPDATE</a>
+                              <a href="#"  th:href="@{/deleteStudent/{id}(id=${each.id})}" class="deleteBtn">DELETE</a>  </td>
+                    <!--     <a href="#" th:href="@{/}" class="back">Back</a>-->
+
+                     </tr>
+         </tbody>
+
+     </table>
+
+
+ </div>
+</body>
+</html>
+
+
